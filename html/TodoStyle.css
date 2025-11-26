@@ -1,0 +1,136 @@
+/* ---------- Global Reset ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: #eef1f5;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+/* ---------- App Container ---------- */
+.container {
+    width: 380px;
+    background: #ffffff;
+    padding: 28px;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+    animation: fadeIn 0.5s ease;
+}
+
+h1 {
+    text-align: center;
+    font-size: 28px;
+    color: #2c3e50;
+    margin-bottom: 25px;
+}
+
+/* ---------- Input Section ---------- */
+.input-area {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#taskInput {
+    flex: 1;
+    padding: 12px;
+    border: 2px solid #d0d7e0;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+#taskInput:focus {
+    border-color: #4c8bf5;
+    outline: none;
+}
+
+#addBtn {
+    padding: 12px 18px;
+    background: #4c8bf5;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.25s;
+}
+
+#addBtn:hover {
+    background: #3b73d9;
+}
+
+/* ---------- Task List ---------- */
+ul {
+    list-style: none;
+    margin-top: 15px;
+}
+
+li {
+    background: #f7f9fc;
+    padding: 13px 15px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 6px solid #4c8bf5;
+    animation: slideIn 0.25s ease;
+    transition: 0.25s;
+}
+
+li:hover {
+    background: #eef2f7;
+}
+
+/* Completed Tasks */
+.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+    border-left-color: #2ecc71 !important;
+}
+
+/* ---------- Action Buttons ---------- */
+.actions button {
+    margin-left: 6px;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.edit {
+    background: #ffd86b;
+}
+
+.edit:hover {
+    background: #f7c847;
+}
+
+.delete {
+    background: #ff6b6b;
+    color: white;
+}
+
+.delete:hover {
+    background: #e04c4c;
+}
+
+/* ---------- Animations ---------- */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideIn {
+    from { transform: translateX(-10px); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ibrahim Hanif - Portfolio</title>
+
+    <!-- Bootstrap CDN -->
+    <link 
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" 
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- Bootstrap Navbar -->
+    <nav class="navbar navbar-expand-lg bg-light shadow-sm">
+        <div class="container-fluid">
+          <a class="navbar-brand fw-bold" href="#">Ibrahim Hanif</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navmenu">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+              <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+              <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+    </nav>
+
+    <!-- Flexbox Layout -->
+    <main class="layout container">
+        <section class="content p-3">
+            <h2 id="about">About Me</h2>
+            <p>
+                Hello! I'm <strong>Ibrahim Hanif</strong>.  
+                I'm passionate about web development, app development, and building modern, responsive websites.
+            </p>
+
+            <h2 id="projects" class="mt-4">Projects</h2>
+
+            <!-- Bootstrap Card Grid -->
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+
+                <!-- Project 1 -->
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="https://picsum.photos/400" class="card-img-top">
+                        <div class="card-body">
+                            <h5 class="card-title">E-commerce Website</h5>
+                            <p class="card-text">A full online shopping platform with product pages and cart system.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="https://picsum.photos/401" class="card-img-top">
+                        <div class="card-body">
+                            <h5 class="card-title">App Development</h5>
+                            <p class="card-text">A cross-platform mobile app designed with modern UI components.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="https://picsum.photos/402" class="card-img-top">
+                        <div class="card-body">
+                            <h5 class="card-title">Web Development</h5>
+                            <p class="card-text">Responsive, clean, user-friendly web interfaces built using HTML, CSS, and JavaScript.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Sidebar -->
+        <aside class="sidebar p-3">
+            <h3>Contact Info</h3>
+            <p><strong>Email:</strong> ibrahim@gmail.com</p>
+            <p><strong>Phone:</strong> 123456</p>
+            <p><strong>LinkedIn:</strong> @linkedin</p>
+        </aside>
+    </main>
+
+    <footer class="text-center py-3 bg-light mt-4">
+        © 2025 — Portfolio by Ibrahim Hanif
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
