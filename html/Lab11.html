@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lab 11 - Canvas & SVG</title>
+  <link rel="stylesheet" href="Lab11.css" />
+</head>
+<body>
+  <header>
+    <h1>Lab 11 — Canvas Drawing & SVG Animation</h1>
+  </header>
+
+  <main>
+    <section class="panel">
+      <h2>Canvas Drawing App</h2>
+      <div class="controls">
+        <label>
+          Color
+          <input id="colorPicker" type="color" value="#222222" />
+        </label>
+
+        <label>
+          Size
+          <input id="sizeRange" type="range" min="1" max="40" value="6" />
+        </label>
+
+        <button id="eraser">Eraser</button>
+        <button id="clearBtn">Clear</button>
+        <button id="saveBtn">Save as PNG</button>
+      </div>
+
+      <div class="canvas-wrap">
+        <canvas id="drawCanvas" width="800" height="450"></canvas>
+      </div>
+
+      <p class="hint">Draw with mouse (desktop) or touch (mobile). Use Eraser to draw in background color.</p>
+    </section>
+
+    <section class="panel">
+      <h2>SVG Animation Example</h2>
+      <div class="svg-wrap">
+        <svg id="demoSvg" viewBox="0 0 800 150" preserveAspectRatio="xMidYMid meet">
+          <rect x="0" y="0" width="100%" height="100%" rx="8" ry="8" fill="#ffffff" stroke="#e3e6ee" />
+          <g id="movingGroup">
+            <circle id="movingCircle" cx="40" cy="75" r="18" fill="#4c8bf5" />
+          </g>
+        </svg>
+      </div>
+      <div class="svg-controls">
+        <button id="startAnim">Start</button>
+        <button id="stopAnim">Stop</button>
+        <label>
+          Speed
+          <input id="speedRange" type="range" min="0.2" max="5" step="0.1" value="1" />
+        </label>
+      </div>
+      <p class="hint">The circle moves horizontally and bounces at the edges — animation driven by requestAnimationFrame.</p>
+    </section>
+  </main>
+
+  <footer>
+    <small>Lab 11 — Canvas & SVG demo</small>
+  </footer>
+
+  <script src="Lab11.js"></script>
+</body>
+</html>
